@@ -1,0 +1,29 @@
+# R
+.Rproj.user/
+*.Rproj
+.Rhistory
+.RData
+*.Rproj
+
+# Données volumineuses (à télécharger manuellement)
+data/*.rds
+data/*.parquet
+data/maison_dvf_plus.csv
+
+# Cache R Markdown
+*_cache/
+*_files/
+
+# Fichiers temporaires LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.nav
+*.snm
+
+# Fichiers temporaires Office
+~$*
+
+# MacOS
+.DS_Store
